@@ -2,7 +2,7 @@
 
 Server otoritatif untuk **Monopoli Kota**, game monopoli multiplayer real-time yang dimainkan dari HP. Semua aturan permainan (giliran, dadu, properti, sewa, kartu Kesempatan/Dana Umum, penjara) diproses di server, jadi klien tidak bisa curang.
 
-Frontend-nya ada di repo terpisah: [monopoli-frontend](https://github.com/AndorePaw/monopoli-frontend).
+Frontend-nya ada di repo terpisah: [monopoli-frontend](https://github.com/andreputrawan/monopoli-frontend).
 
 ## Fitur
 
